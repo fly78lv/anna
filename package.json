@@ -1,0 +1,19 @@
+{
+  "name": "mini-notes-anna-app",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Mini Notes Anna App with project-local Anna CLI and uv tooling.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "postinstall": "node scripts/postinstall.mjs",
+    "doctor": "anna-app doctor",
+    "validate": "anna-app validate --strict",
+    "dev": "anna-app dev"
+  },
+  "devDependencies": {
+    "@anna-ai/cli": "^0.1.9"
+  }
+}
+

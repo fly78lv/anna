@@ -1,0 +1,6 @@
+.uv-cache/
+node_modules/
+.venv/
+executas/**/.venv/
+executas/**/__pycache__/
+bundle/.DS_Store

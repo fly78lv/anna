@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv python *)",
+      "Bash(uv cache *)",
+      "Bash(taskkill /f /im anna-app-bridge.exe)",
+      "Bash(taskkill /f /im anna-app.exe)",
+      "Bash(npm run *)",
+      "Bash(rm -rf \"C:\\\\Users\\\\ST\\\\AppData\\\\Local\\\\uv\\\\cache\\\\archive-v0\\\\v51Xlmt3DVRW84ngd539a\" && echo \"deleted\")",
+      "Bash(UV_PYTHON=3.12 npm run dev)",
+      "Bash(ls \"C:\\\\Users\\\\ST\\\\AppData\\\\Local\\\\uv\\\\cache\\\\archive-v0\\\\\" 2>/dev/null | head -20 && echo \"---\" && ls \"C:\\\\Users\\\\ST\\\\AppData\\\\Local\\\\uv\\\\cache\\\\environments-wolves-v0\\\\\" 2>/dev/null | head -20 && echo \"---\" && ls \"C:\\\\Users\\\\ST\\\\AppData\\\\Local\\\\uv\\\\cache\\\\built-wheels-v0\\\\\" 2>/dev/null | head -20)",
+      "Read(//c/Users/ST/AppData/Local/uv/cache/archive-v0\" 2>/dev/**)",
+      "Read(//c/Users/ST/AppData/Local/uv/cache/built-wheels-v0\" 2>/dev/**)",
+      "Bash(ls \"C:\\\\Users\\\\ST\\\\AppData\\\\Local\\\\uv\\\\cache\\\\archive-v0\" 2>/dev/null | head -20; echo \"---\"; ls \"C:\\\\Users\\\\ST\\\\AppData\\\\Local\\\\uv\\\\cache\" 2>/dev/null | head -20)",
+      "Read(//c/Users/ST/AppData/Local/uv/cache/archive-v0/**)",
+      "Read(//c/Users/ST/AppData/Local/uv/cache/**)",
+      "Bash(read dir *)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\ST\\AppData\\Local\\uv\\cache\\archive-v0\\v51Xlmt3DVRW84ngd539a"
+    ]
+  }
+}

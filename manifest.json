@@ -1,0 +1,53 @@
+{
+  "schema": 2,
+  "permissions": [
+    "tools.invoke",
+    "window.set_title"
+  ],
+  "required_executas": [
+    {
+      "tool_id": "tool-dev-summarizer"
+    }
+  ],
+  "tags": [
+    "notes",
+    "productivity"
+  ],
+  "ui": {
+    "bundle": {
+      "format": "static-spa",
+      "entry": "index.html",
+      "external_origins": []
+    },
+    "views": [
+      {
+        "name": "main",
+        "title": "Mini Notes",
+        "default": true,
+        "default_size": {
+          "w": 1100,
+          "h": 780
+        },
+        "min_size": {
+          "w": 360,
+          "h": 480
+        }
+      }
+    ],
+    "host_api": {
+      "tools": [
+        "tool-dev-summarizer"
+      ],
+      "window": [
+        "set_title"
+      ]
+    },
+    "csp_overrides": {},
+    "state_merge": "last_writer_wins"
+  },
+  "dev": {
+    "fixtures": [],
+    "seed_storage": {},
+    "user_id": 1
+  }
+}

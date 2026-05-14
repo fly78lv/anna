@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mini Notes</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="hero-card">
+        <p class="eyebrow">Anna Mini App</p>
+        <div class="hero-row">
+          <div>
+            <h1>Mini Notes</h1>
+            <p class="hero-copy">
+              记录临时想法、待办和跟进事项，然后一键把当前笔记交给本地 summarizer tool 做规则总结。
+            </p>
+          </div>
+          <div class="runtime-badge" id="runtime-badge">连接中</div>
+        </div>
+      </section>
+
+      <section class="panel composer-panel">
+        <form id="note-form" class="composer-form">
+          <label class="field-label" for="note-input">新笔记</label>
+          <div class="composer-row">
+            <textarea
+              id="note-input"
+              name="note"
+              rows="3"
+              maxlength="200"
+              placeholder="比如：明天跟客户 follow up / 修复登录 bug / 准备 workshop 提纲"
+            ></textarea>
+            <button type="submit" class="primary-button">保存笔记</button>
+          </div>
+          <p class="helper-text" id="form-message">笔记只保存在当前会话内存里，刷新页面后会清空。</p>
+        </form>
+      </section>
+
+      <section class="content-grid">
+        <section class="panel notes-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Notes</p>
+              <h2>笔记列表</h2>
+            </div>
+            <span class="count-chip" id="note-count">0 条</span>
+          </div>
+          <div id="empty-state" class="empty-state">
+            还没有笔记，先输入一条内容试试看。
+          </div>
+          <ol id="notes-list" class="notes-list" aria-live="polite"></ol>
+        </section>
+
+        <section class="panel summary-panel">
+          <div class="panel-heading">
+            <div>
+              <p class="eyebrow">Tool</p>
+              <h2>总结输出</h2>
+            </div>
+            <button id="summarize-button" class="secondary-button" type="button">
+              Summarize
+            </button>
+          </div>
+          <p class="summary-status" id="summary-status">
+            添加至少一条笔记后，就可以调用 summarizer tool。
+          </p>
+          <article class="summary-card" id="summary-card" aria-live="polite">
+            <p class="summary-placeholder">总结结果会显示在这里。</p>
+          </article>
+        </section>
+      </section>
+    </main>
+  </body>
+</html>
+
